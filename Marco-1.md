@@ -6,28 +6,28 @@ https://trello.com/invite/b/iu1qOrFj/ATTI57d03ecf443857361a5eb327ec307beaF1E03E2
 
 ##Histórias de Usuário (HU)
 
-HU01: **Como secretaria**, quero cadastrar e atualizar informações dos usuários para organizar o processo de agendamentos de refeição.
-HU02: **Como secretaria**, quero fazer a integração dos dados com base nos dados existentes no sistema para que haja rapidez no processo de cadastro.
-HU03: **Como secretaria**, quero fazer a liberação do sistema, quando houver bloqueio parcial devido a repetição tripla de não presença após agendamento para que o aluno siga usando o sistema.
-HU04: **Como secretaria**, quero assegurar que o sistema contenha os dados dos alunos corretamente e atualizados para que não ocorra inconsistência na hora do agendamento da refeição.
-HU05: **Como aluno/servidor**, quero agendar minhas refeições para que eu possa planejar minha janta.
-HU06: **Como aluno/servidor**, quero visualizar o cardápio semanal para que eu possa confirmar o agendamento ou não.
-HU07: **Como aluno/servidor**, quero ter acesso a possíveis mudanças no cardápio para que possa decidir se vou ou não fazer o agendamento da refeição.
-HU08: **Como aluno/servidor**, quero ser notificado quando não houver refeições no dia para que eu não vá ao refeitório em vão.
-HU09: **Como administração da escola**, quero gerenciar todos os agendamentos para que eu tenha controle do fluxo.
-HU10: **Como administração da escola**, quero ter acesso a lista de todos os usuários do agendamento de refeições para que assegure que está funcionando de maneira satisfatória.
-HU11: **Como administração da escola**, quero poder modificar os cardápios para que quando os auxiliares de cozinha não conseguirem o sistema funcionar.
-HU12: **Como administração da escola**, quero ter controle de quantos alunos em média vão ao refeitório para que consiga fazer gráficos mostrando, por exemplo, dias de maior demanda.
-HU13: **Como equipe da cozinha**, quero enviar informações dos cardápios para o sistema para que os usuários possam verificar os pratos servidos semanalmente.
-HU14: **Como equipe da cozinha**, quero modificar informações dos cardápios, quando necessário, para que o sistema seja atualizado e assegurar a adesão.
-HU15: **Como equipe da cozinha**, quero atualizar o cardápio caso não haja refeição no dia para que os usuários não façam o agendamento no dia.
-HU16: **Como equipe da cozinha**, quero analisar a quantidade de pessoas que agendaram refeições no dia, para que eu prepare somente a quantidade de alimentos necessários.
-HU17: **Como equipe do refeitório**, quero validar os QR codes gerados após agendamento para que possa confirmar ou não o agendamento do usuário.
-HU18: **Como equipe do refeitório**, quero verificar a lista dos usuários agendados para verificar se todos os QR codes aproximados foram contabilizados.
-HU19: **Como equipe do refeitório**, quero ter acesso a todos os agendamentos feitos no dia para caso algum usuário não agendar possa verificar a disponibilidade com a cozinha.
-HU20: **Como cozinha**, quero colocar o estoque no sistema para a administração controlar.
-HU21: **Como administração**, quero poder verificar o estoque para que eu possa comprar ou não mais produtos.
-HU22: **Como cozinha**, quero colocar os produtos usados no dia para que a administração possa ter controle.
+* HU01: **Como secretaria**, quero cadastrar e atualizar informações dos usuários para organizar o processo de agendamentos de refeição.
+* HU02: **Como secretaria**, quero fazer a integração dos dados com base nos dados existentes no sistema para que haja rapidez no processo de cadastro.
+* HU03: **Como secretaria**, quero fazer a liberação do sistema, quando houver bloqueio parcial devido a repetição tripla de não presença após agendamento para que o aluno siga usando o sistema.
+* HU04: **Como secretaria**, quero assegurar que o sistema contenha os dados dos alunos corretamente e atualizados para que não ocorra inconsistência na hora do agendamento da refeição.
+* HU05: **Como aluno/servidor**, quero agendar minhas refeições para que eu possa planejar minha janta.
+* HU06: **Como aluno/servidor**, quero visualizar o cardápio semanal para que eu possa confirmar o agendamento ou não.
+* HU07: **Como aluno/servidor**, quero ter acesso a possíveis mudanças no cardápio para que possa decidir se vou ou não fazer o agendamento da refeição.
+* HU08: **Como aluno/servidor**, quero ser notificado quando não houver refeições no dia para que eu não vá ao refeitório em vão.
+* HU09: **Como administração da escola**, quero gerenciar todos os agendamentos para que eu tenha controle do fluxo.
+* HU10: **Como administração da escola**, quero ter acesso a lista de todos os usuários do agendamento de refeições para que assegure que está funcionando de maneira satisfatória.
+* HU11: **Como administração da escola**, quero poder modificar os cardápios para que quando os auxiliares de cozinha não conseguirem o sistema funcionar.
+* HU12: **Como administração da escola**, quero ter controle de quantos alunos em média vão ao refeitório para que consiga fazer gráficos mostrando, por exemplo, dias de maior demanda.
+* HU13: **Como equipe da cozinha**, quero enviar informações dos cardápios para o sistema para que os usuários possam verificar os pratos servidos semanalmente.
+* HU14: **Como equipe da cozinha**, quero modificar informações dos cardápios, quando necessário, para que o sistema seja atualizado e assegurar a adesão.
+* HU15: **Como equipe da cozinha**, quero atualizar o cardápio caso não haja refeição no dia para que os usuários não façam o agendamento no dia.
+* HU16: **Como equipe da cozinha**, quero analisar a quantidade de pessoas que agendaram refeições no dia, para que eu prepare somente a quantidade de alimentos necessários.
+* HU17: **Como equipe do refeitório**, quero validar os QR codes gerados após agendamento para que possa confirmar ou não o agendamento do usuário.
+* HU18: **Como equipe do refeitório**, quero verificar a lista dos usuários agendados para verificar se todos os QR codes aproximados foram contabilizados.
+* HU19: **Como equipe do refeitório**, quero ter acesso a todos os agendamentos feitos no dia para caso algum usuário não agendar possa verificar a disponibilidade com a cozinha.
+* HU20: **Como cozinha**, quero colocar o estoque no sistema para a administração controlar.
+* HU21: **Como administração**, quero poder verificar o estoque para que eu possa comprar ou não mais produtos.
+* HU22: **Como cozinha**, quero colocar os produtos usados no dia para que a administração possa ter controle.
 
 ##Requisitos Não Funcionais (RNF)
 
