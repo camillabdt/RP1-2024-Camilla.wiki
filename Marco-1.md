@@ -1,5 +1,5 @@
 # Agendamento de Refeições Escolares
-## Este repositório contém todos os arquivos e documentações relacionados ao projeto "Agendamento de Refeições Escolares". O sistema foi desenvolvido para otimizar e gerenciar o processo de agendamento de refeições em um ambiente escolar. Ele oferece uma interface intuitiva para que alunos, servidores e equipe administrativa possam interagir de maneira eficaz com o sistema.
+Este repositório contém todos os arquivos e documentações relacionados ao projeto "Agendamento de Refeições Escolares". O sistema foi desenvolvido para otimizar e gerenciar o processo de agendamento de refeições em um ambiente escolar. Ele oferece uma interface intuitiva para que alunos, servidores e equipe administrativa possam interagir de maneira eficaz com o sistema.
 
 Link para o Trello
 https://trello.com/invite/b/iu1qOrFj/ATTI57d03ecf443857361a5eb327ec307beaF1E03E25/resolucao-de-problemas-i
