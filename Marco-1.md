@@ -7,8 +7,8 @@ https://trello.com/invite/b/iu1qOrFj/ATTI57d03ecf443857361a5eb327ec307beaF1E03E2
 ## Histórias de Usuário (HU)
 
 * HU01: **Como secretaria**, quero cadastrar e atualizar informações dos usuários para organizar o processo de agendamentos de refeição.
-* HU02: **Como secretaria**, quero fazer a integração dos dados com base nos dados existentes no sistema para que haja rapidez no processo de cadastro.
-* HU03: **Como secretaria**, quero fazer a liberação do sistema, quando houver bloqueio parcial devido a repetição tripla de não presença após agendamento para que o aluno siga usando o sistema.
+* HU02: **Como secretaria**, quero fazer a integração dos dados com base nos dados existentes no sistema da escola para que haja rapidez no processo de cadastro.
+* HU03: **Como secretaria**, quero fazer a liberação do sistema, quando houver bloqueio parcial devido a repetição tripla de não presença após agendamento para que o aluno consiga fazer o agendamento.
 * HU04: **Como secretaria**, quero assegurar que o sistema contenha os dados dos alunos corretamente e atualizados para que não ocorra inconsistência na hora do agendamento da refeição.
 * HU05: **Como aluno/servidor**, quero agendar minhas refeições para que eu possa planejar minha janta.
 * HU06: **Como aluno/servidor**, quero visualizar o cardápio semanal para que eu possa confirmar o agendamento ou não.
@@ -31,30 +31,30 @@ https://trello.com/invite/b/iu1qOrFj/ATTI57d03ecf443857361a5eb327ec307beaF1E03E2
 
 ## Requisitos Não Funcionais (RNF)
 
-* RNF1: Interface intuitiva e fácil de usar.
-* RNF2: Respostas rápidas do sistema.
-* RNF3: Proteção de dados pessoais e informações de agendamento.
-* RNF4: Capacidade de suportar um grande número de usuários simultâneos.
-* RNF5: Alta disponibilidade e baixa taxa de erros.
-* RNF6: Funciona em diferentes dispositivos e sistemas operacionais.
-* RNF7: Segurança na gestão e verificação de dados pessoais dos usuários.
-* RNF8: Integração eficiente com a base de dados existente da escola para a automação eficiente do agendamento.
-* RNF9: Sistema adaptável para permitir acessos por diferentes dispositivos (computadores, tablets, smartphones).
-* RNF10: Capacidade de gerar relatórios detalhados das listas de agendamento para a cozinha e gestão.
+* RNF1: A interface deve ser intuitiva e fácil de usar.
+* RNF2: As respostas devem ser rápidas do sistema.
+* RNF3: Deve haver uma proteção de dados pessoais e informações de agendamento.
+* RNF4: O sistema de ter a capacidade de suportar um grande número de usuários simultâneos.
+* RNF5: Deve haver uma alta disponibilidade e baixa taxa de erros.
+* RNF6: O sistema deve funciona em diferentes dispositivos e sistemas operacionais.
+* RNF7: Deve haver segurança na gestão e verificação de dados pessoais dos usuários.
+* RNF8: Deve ocorrer a integração eficiente com a base de dados existente da escola para a automação eficiente do agendamento.
+* RNF9: O sistema deve ser adaptável, para permitir acessos por diferentes dispositivos (computadores, tablets, smartphones).
+* RNF10: O sistema deve ter a capacidade de gerar relatórios detalhados das listas de agendamento para a cozinha e gestão.
 * RNF11: O sistema deve implementar um mecanismo de backup automático para garantir a integridade e a recuperação de dados.
 
 ## Regras de Negócio (RN)
 
-* RN01: A refeição só é servida após a validação do QR code gerado pelo sistema.
-* RN02: Após três falhas em comparecer ao agendamento, o usuário é bloqueado e requer desbloqueio pela secretaria.
-* RN03: Relatórios são gerados toda sexta-feira para análise administrativa.
-* RN04: Usuários podem cancelar suas refeições, e a cozinha deve ser notificada desses cancelamentos.
-* RN05: O sistema deve enviar notificações automáticas aos usuários sobre falta de refeições, preferencialmente com 24 horas de antecedência.
-* RN06: O cardápio semanal deve ser atualizado pela equipe da cozinha/administração até o domingo da semana anterior e uma vez publicado, deve estar visível para todos os usuários sem restrições.
+* RN01: A refeição só é servida após a validação do QR code gerado pelo sistema de agendamentos.
+* RN02: Após três falhas em comparecer ao agendamento, o usuário é bloqueado e requer desbloqueio, feito pela secretaria.
+* RN03: Relatórios do sistema de agendamento são gerados toda sexta-feira para análise administrativa.
+* RN04: Usuários podem cancelar seus agendamentos de refeições, e a cozinha deve ser notificada desses cancelamentos.
+* RN05: O sistema deve enviar notificações automáticas aos usuários sobre falta de refeições no dia, preferencialmente com 24 horas de antecedência.
+* RN06: O cardápio semanal deve ser atualizado no sistema de agendamento, pela equipe da cozinha e/ou administração até o domingo da semana anterior.
 * RN07: Agendamentos para refeições devem ser feitos até as 19:30 do dia da refeição. Após este horário, o sistema bloqueará agendamentos para este dia, podendo somente agendar para o dia seguinte.
 * RN08: Se houver alteração do cardápio com menos de 48 horas antes das refeições, então haverá uma notificação do sistema ao usuário que houve mudanças.
 * RN09: Uma lista com todos os agendamentos será gerada automaticamente após as 19:30 e enviada para a cozinha e gestão do sistema para preparação e controle.
 * RN10: Para acesso à refeição, o usuário deve apresentar o QR code gerado no momento do agendamento. O sistema de leitura de QR code deve validar a autenticidade e a validade do código.
 * RN11: Durante o agendamento, devem ser coletadas informações do usuário, incluindo nome, CPF, status (aluno ou servidor), e opcionalmente uma foto, para fins de identificação e segurança.
-* RN12: O sistema deve integrar-se à base de dados existente da secretaria para verificação e cadastro de usuários, garantindo a consistência das informações.
-
+* RN12: O sistema de agendamentos deve integrar-se à base de dados existente da secretaria para verificação e cadastro de usuários, garantindo a consistência das informações.
+* RN13: uma vez publicado, o cardápio deve estar visível para todos os usuários sem restrições.
